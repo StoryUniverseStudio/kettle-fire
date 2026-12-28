@@ -76,7 +76,7 @@ All textures were made by [ambientCG](https://ambientcg.com/) and released under
 
 | Used for | Texture | Original | Also listed at | Download used |
 |---|---|---|---|---|
-| Kettle | Metal 049C | [ambientCG](https://ambientcg.com/a/Metal049C) | [CC0 Textures](https://cc0-textures.com/t/cc0t-metal-049c) | [8K JPG](https://ambientcg.com/get?file=Metal049C_8K-JPG.zip) |
+| Kettle | Metal 049C | [ambientCG](https://ambientcg.com/a/Metal049C) | Not found | [8K JPG](https://ambientcg.com/get?file=Metal049C_8K-JPG.zip) |
 | Handle | Metal 021 | [ambientCG](https://ambientcg.com/a/Metal021) | [CC0 Textures](https://cc0-textures.com/t/cc0t-metal-021) | [8K JPG](https://ambientcg.com/get?file=Metal021_8K-JPG.zip) |
 | Bark | Bark 012 | [ambientCG](https://ambientcg.com/a/Bark012) | [CC0 Textures](https://cc0-textures.com/t/cc0t-bark-012) | [8K JPG](https://ambientcg.com/get?file=Bark012_8K-JPG.zip) |
 | Bare wood | Wood 049 | [ambientCG](https://ambientcg.com/a/Wood049) | [CC0 Textures](https://cc0-textures.com/t/cc0t-wood-049) | [8K JPG](https://ambientcg.com/get?file=Wood049_8K-JPG.zip) |
