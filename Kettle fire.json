@@ -1,0 +1,52 @@
+{
+  "recipe": 1,
+  "name": "Kettle fire",
+  "size": 0.3,
+  "uses": {
+    "bark-oak": "github:StoryUniverseStudio/bark-oak",
+    "camp-kettle": "github:StoryUniverseStudio/camp-kettle",
+    "forged-iron": "github:StoryUniverseStudio/forged-iron",
+    "forked-stake": "github:StoryUniverseStudio/forked-stake",
+    "log": "github:StoryUniverseStudio/log",
+    "tinned-iron": "github:StoryUniverseStudio/tinned-iron",
+    "wood-charred": "github:StoryUniverseStudio/wood-charred",
+    "wood-oak": "github:StoryUniverseStudio/wood-oak"
+  },
+  "parts": {"Forked stake": "forked-stake/Forked stake", "Log": "log/Log", "Camp kettle": "camp-kettle/Camp kettle"},
+  "materials": {
+    "Oak bark": "bark-oak/Oak bark",
+    "Oak": "wood-oak/Oak wood",
+    "Oak end grain": "wood-oak/Oak wood",
+    "Charred wood": "wood-charred/Charred wood",
+    "Tinned iron": "tinned-iron/Tinned iron",
+    "Forged iron": "forged-iron/Forged iron"
+  },
+  "pieces": [
+    {
+      "name": "stake 1",
+      "at": [0.68, 0, 0],
+      "turn": [0, 0.03, 1.5708],
+      "part": "Forked stake",
+      "materials": {"Bark": "Oak bark", "Wood": "Oak", "End grain": "Oak end grain"}
+    },
+    {
+      "name": "stake 2",
+      "at": [-0.68, 0, 0],
+      "turn": [0.02, -0.03, -1.5708],
+      "part": "Forked stake",
+      "settings": {"Thickness": 0.034, "Fork angle": 1.05, "Lean": -0.25, "Seed": 2},
+      "materials": {"Bark": "Oak bark", "Wood": "Oak", "End grain": "Oak end grain"}
+    },
+    {
+      "name": "pole",
+      "at": [-0.0002, 0.0279, 0.6873],
+      "turn": [0, 0.0036, 0.0031],
+      "scale": [0.72, 0.72, 0.72],
+      "part": "Log",
+      "settings": {"Length": 2.4, "Thickness": 0.065, "Taper": 0.3, "Seed": 10, "Bend": 0.015, "Crookedness": 0.5, "Thin end": "Chopped"},
+      "materials": {"Bark": "Oak bark", "Wood": "Oak", "End grain": "Oak end grain", "Charred wood": "Charred wood"}
+    },
+    {"name": "kettle", "at": [0.03, 0.0282, 0.3751], "turn": [0, 0, 1.6908], "part": "Camp kettle", "materials": {"Metal": "Tinned iron", "Handle metal": "Forged iron"}}
+  ],
+  "ready_made": [{"name": "Kettle fire"}]
+}
