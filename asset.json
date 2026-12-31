@@ -1,10 +1,10 @@
 {
-  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.6.0/asset.schema.json",
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.7.1/asset.schema.json",
   "schema": 1,
   "name": "kettle-fire",
   "title": "Kettle fire",
   "description": "A camp kettle for Blender, hung from a pole between two forked stakes.",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "type": "assembly",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/kettle-fire",
@@ -13,25 +13,25 @@
   "blender": {"tested": "5.3"},
   "dependencies": {
     "open": {
-      "StoryUniverseStudio/bark-oak": "1.0.1",
-      "StoryUniverseStudio/camp-kettle": "1.0.1",
-      "StoryUniverseStudio/forged-iron": "1.1.3",
-      "StoryUniverseStudio/forked-stake": "1.0.1",
-      "StoryUniverseStudio/log": "1.0.1",
-      "StoryUniverseStudio/tinned-iron": "1.0.1",
-      "StoryUniverseStudio/wood-charred": "1.0.1",
-      "StoryUniverseStudio/wood-oak": "1.0.5"
+      "StoryUniverseStudio/bark-oak": "1.0.2",
+      "StoryUniverseStudio/camp-kettle": "1.1.0",
+      "StoryUniverseStudio/forged-iron": "1.1.4",
+      "StoryUniverseStudio/forked-stake": "1.1.0",
+      "StoryUniverseStudio/log": "1.1.0",
+      "StoryUniverseStudio/tinned-iron": "1.0.2",
+      "StoryUniverseStudio/wood-charred": "1.0.2",
+      "StoryUniverseStudio/wood-oak": "1.0.6"
     },
     "build": {
-      "StoryUniverseStudio/asset-format": "1.6.1",
-      "StoryUniverseStudio/bark-oak": "1.0.1",
-      "StoryUniverseStudio/camp-kettle": "1.0.1",
-      "StoryUniverseStudio/forged-iron": "1.1.3",
-      "StoryUniverseStudio/forked-stake": "1.0.1",
-      "StoryUniverseStudio/log": "1.0.1",
-      "StoryUniverseStudio/tinned-iron": "1.0.1",
-      "StoryUniverseStudio/wood-charred": "1.0.1",
-      "StoryUniverseStudio/wood-oak": "1.0.5"
+      "StoryUniverseStudio/asset-format": "1.7.2",
+      "StoryUniverseStudio/bark-oak": "1.0.2",
+      "StoryUniverseStudio/camp-kettle": "1.1.0",
+      "StoryUniverseStudio/forged-iron": "1.1.4",
+      "StoryUniverseStudio/forked-stake": "1.1.0",
+      "StoryUniverseStudio/log": "1.1.0",
+      "StoryUniverseStudio/tinned-iron": "1.0.2",
+      "StoryUniverseStudio/wood-charred": "1.0.2",
+      "StoryUniverseStudio/wood-oak": "1.0.6"
     }
   },
   "recipes": ["Kettle fire.json"],

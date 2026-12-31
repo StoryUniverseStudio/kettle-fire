@@ -104,6 +104,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **2.0.1:** its file list names the newest version of every part, and its recipe passes the new check on moving parts. It looks and works the same as before
 - **2.0.0:** now built from a recipe, `Kettle fire.json`, instead of its own scripts. Ready-made files are no longer stored here, because the recipe can build them. The old files and scripts are in version 1.0.1. It looks the same
 - **1.0.1:** adds tags and a thumbnail to asset.json. The Blender files are the same
 - **1.0.0:** first version
